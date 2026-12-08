@@ -1,4 +1,4 @@
-# Qubrix Notes
+i8390283@gmail.com# Qubrix Notes
 <img width="512" height="171" alt="image" src="https://github.com/user-attachments/assets/b67d8330-52ee-4c7c-bbcf-66a13a4befa5" />
 
 
@@ -75,8 +75,6 @@ This project is licensed under the MIT License. See the LICENSE file for details
 
 ## Author
 
-Created by itsu19971223(JavaScript, SQL), uSER12157(Python) and 123gamer911(HTML, CSS)
+Created by itsu19971223(JavaScript, SQL), uSER12157(Python), 123gamer911(HTML,CSS) and ritwikms1812-spec(AI, deployment & Marketing specialist)
 
-- itsu19971223 specializes in JavaScript and SQL.
-- 123gamer911 specializes in HTML and CSS.
-- uSER12157 specializes in Python.
+Note: This application is made by a group of secondary schoolers. 
