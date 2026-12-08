@@ -1,4 +1,4 @@
-i8390283@gmail.com# Qubrix Notes
+# Qubrix Notes
 <img width="512" height="171" alt="image" src="https://github.com/user-attachments/assets/b67d8330-52ee-4c7c-bbcf-66a13a4befa5" />
 
 
